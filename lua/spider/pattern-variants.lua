@@ -34,7 +34,7 @@ local fullWord = {
 
 ---@type patternList
 local anyPunctuation = {
-	punctuation = "%p+",
+	punctuation = "%p",
 }
 
 ---@param var any
